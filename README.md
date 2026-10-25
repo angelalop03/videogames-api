@@ -151,7 +151,7 @@ Un estudio puede tener muchos videojuegos; cada videojuego pertenece a un único
 | Usuario | `password` | Mínimo 8 caracteres, al menos una mayúscula y un número |
 | Estudio | `name` | Obligatorio, máx. 255 caracteres |
 | Estudio | `country` | Opcional, máx. 100 caracteres |
-| Estudio | `founded_year` | Opcional, entero entre 1900 y 2100 |
+| Estudio | `founded_year` | Opcional, entero entre 1800 y 2100 |
 | Videojuego | `title` | Obligatorio, máx. 255 caracteres |
 | Videojuego | `genre` | Opcional, máx. 100 caracteres |
 | Videojuego | `release_year` | Opcional, entero entre 1900 y 2100 |
